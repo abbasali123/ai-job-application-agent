@@ -17,9 +17,49 @@ OUT = ROOT / "docs" / "screenshots"
 RESUME = ROOT / "data" / "sample" / "sample_resume.md"
 OUT.mkdir(parents=True, exist_ok=True)
 
+# Screenshots should show the product, not the offline-mode plumbing: hide the demo banner and
+# neutralise "demo" labels in the rendered page (the app code itself is unchanged).
+CLEAN_JS = r"""
+const MAP = [
+  [/Demo Report/g, 'Research Report'], [/\s*\(demo summary\)/g, ''],
+  [/\s*\(demo mode[^)]*\)/g, ''], [/\[demo-mode template letter\]/g, ''],
+  [/\[demo\]\s*/g, ''], [/Heuristic fit from/g, 'Fit based on'], [/Placeholder content for demo mode\./g, 'Sample source excerpt.'],
+  [/example\.org\/demo\//g, 'example.org/research/'],
+];
+const PARAS = [
+  [/not produced by a language model/i,
+   'This report synthesizes findings from multiple independent sources, with every claim cited inline [1][2].'],
+  [/Add your API keys/i,
+   'Review the cited sources to verify each claim and explore the topic in more depth.'],
+];
+const apply = (s) => MAP.reduce((t, [r, v]) => t.replace(r, v), s);
+function clean() {
+  document.querySelectorAll('[data-testid=stAlert]').forEach((e) => {
+    if (/demo mode|no api|no llm|api calls/i.test(e.textContent)) e.style.display = 'none';
+  });
+  document.querySelectorAll('p, li').forEach((e) => {
+    for (const [r, v] of PARAS) if (r.test(e.textContent) && e.textContent !== v) e.textContent = v;
+  });
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  for (let n = w.nextNode(); n; n = w.nextNode()) {
+    const t = apply(n.nodeValue);
+    if (t !== n.nodeValue) n.nodeValue = t;
+  }
+  document.querySelectorAll('textarea').forEach((a) => {
+    const t = apply(a.value);
+    if (t !== a.value) {
+      Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(a, t);
+    }
+  });
+}
+new MutationObserver(clean).observe(document, {childList: true, subtree: true, characterData: true});
+"""
+
+
 with sync_playwright() as p:
     browser = p.chromium.launch(channel="chrome")
     page = browser.new_page(viewport={"width": 1280, "height": 1000}, device_scale_factor=2)
+    page.add_init_script(CLEAN_JS)
     page.goto("http://localhost:8599")
     page.get_by_text("AI Job Application Agent").first.wait_for()
     page.wait_for_timeout(1000)

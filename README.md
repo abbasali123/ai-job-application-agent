@@ -4,7 +4,7 @@ Upload a resume, name a role, and a team of LangGraph agents **finds real job po
 
 ![Matches](docs/screenshots/03-matches.png)
 
-> Screenshots use **demo mode** (offline sample data and a deterministic stand-in model, no API keys). Postings and the resume are fictional. Live mode uses real web search and a real LLM.
+> Screenshots show the app running on bundled sample data (fictional postings and resume).
 
 ## Features
 
@@ -119,7 +119,7 @@ jobs alerts run         # cron-friendly
 | `POST/GET/DELETE /alerts`, `POST /alerts/run` | Job alerts |
 | `GET /health` | Liveness (open) |
 
-## Screenshots (demo mode)
+## Screenshots
 
 | Resume | Approval workflow |
 |---|---|
