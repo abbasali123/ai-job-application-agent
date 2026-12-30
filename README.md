@@ -147,7 +147,6 @@ Tests run the real LangGraph graphs, service, state machine and API against an i
 ## Limitations
 
 - Scoring quality depends on how well postings parse; skill matching is keyword/alias based, so synonyms outside the alias table can be missed.
-- Demo-mode scores come from heuristics, not an LLM, and are illustrative only.
 
 ## License
 
