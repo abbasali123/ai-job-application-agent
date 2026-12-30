@@ -1,0 +1,180 @@
+[
+  {
+    "url": "https://careers.example.com/lumen-ai/ai-engineer",
+    "title": "AI Engineer",
+    "company": "Lumen AI",
+    "location": "Remote (US)",
+    "remote": true,
+    "seniority": "Mid",
+    "employment_type": "Full-time",
+    "description": "Build LLM-powered features: RAG pipelines, evaluation and APIs for enterprise customers.",
+    "required_skills": [
+      "Python",
+      "LangChain",
+      "RAG",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "nice_to_have_skills": [
+      "AWS",
+      "Pytest"
+    ],
+    "source": "careers.example.com"
+  },
+  {
+    "url": "https://careers.example.com/orbitpay/senior-ml-engineer",
+    "title": "Senior Machine Learning Engineer",
+    "company": "OrbitPay",
+    "location": "New York, NY",
+    "remote": false,
+    "seniority": "Senior",
+    "employment_type": "Full-time",
+    "description": "Own fraud-detection models end to end, from feature pipelines to monitoring.",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "Spark",
+      "Airflow",
+      "SQL",
+      "Kubernetes"
+    ],
+    "nice_to_have_skills": [
+      "Kafka",
+      "Terraform"
+    ],
+    "source": "careers.example.com"
+  },
+  {
+    "url": "https://careers.example.com/harborlane/backend-engineer",
+    "title": "Backend Engineer, AI Platform",
+    "company": "Harborlane",
+    "location": "Remote (EU/US)",
+    "remote": true,
+    "seniority": "Mid",
+    "employment_type": "Full-time",
+    "description": "Design APIs and services that expose LLM capabilities to internal teams.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "AWS"
+    ],
+    "nice_to_have_skills": [
+      "Kubernetes",
+      "LangGraph"
+    ],
+    "source": "careers.example.com"
+  },
+  {
+    "url": "https://careers.example.com/quillworks/llm-application-developer",
+    "title": "LLM Application Developer",
+    "company": "Quillworks",
+    "location": "Austin, TX",
+    "remote": false,
+    "seniority": "Mid",
+    "employment_type": "Full-time",
+    "description": "Prototype and ship agentic workflows with LangGraph and vector search.",
+    "required_skills": [
+      "Python",
+      "LangGraph",
+      "LangChain",
+      "Vector databases",
+      "TypeScript"
+    ],
+    "nice_to_have_skills": [
+      "React",
+      "OpenAI"
+    ],
+    "source": "careers.example.com"
+  },
+  {
+    "url": "https://careers.example.com/stackhaven/staff-platform-engineer",
+    "title": "Staff Platform Engineer",
+    "company": "Stackhaven",
+    "location": "Remote (US)",
+    "remote": true,
+    "seniority": "Staff",
+    "employment_type": "Full-time",
+    "description": "Lead our internal developer platform: Kubernetes, Terraform and observability.",
+    "required_skills": [
+      "Kubernetes",
+      "Terraform",
+      "Go",
+      "AWS",
+      "Prometheus",
+      "CI/CD"
+    ],
+    "nice_to_have_skills": [
+      "Grafana",
+      "Python"
+    ],
+    "source": "careers.example.com"
+  },
+  {
+    "url": "https://careers.example.com/pinecrest/ai-solutions-engineer",
+    "title": "AI Solutions Engineer",
+    "company": "Pinecrest Health",
+    "location": "Remote (US)",
+    "remote": true,
+    "seniority": "Mid",
+    "employment_type": "Full-time",
+    "description": "Work with clinicians to deploy LLM tools; build prototypes in Python and Streamlit.",
+    "required_skills": [
+      "Python",
+      "LLM",
+      "Streamlit",
+      "SQL",
+      "REST"
+    ],
+    "nice_to_have_skills": [
+      "Docker",
+      "Pydantic"
+    ],
+    "source": "careers.example.com"
+  },
+  {
+    "url": "https://careers.example.com/graniteflow/data-engineer",
+    "title": "Data Engineer",
+    "company": "Graniteflow",
+    "location": "Chicago, IL",
+    "remote": false,
+    "seniority": "Mid",
+    "employment_type": "Full-time",
+    "description": "Build batch and streaming data pipelines on the cloud warehouse.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Airflow",
+      "dbt",
+      "Spark",
+      "AWS"
+    ],
+    "nice_to_have_skills": [
+      "Kafka"
+    ],
+    "source": "careers.example.com"
+  },
+  {
+    "url": "https://careers.example.com/brightmeridian/junior-ai-engineer",
+    "title": "Junior AI Engineer",
+    "company": "Bright Meridian",
+    "location": "Remote (US)",
+    "remote": true,
+    "seniority": "Junior",
+    "employment_type": "Full-time",
+    "description": "Support the AI team with prompt evaluation, data labeling tools and Python scripts.",
+    "required_skills": [
+      "Python",
+      "LLM",
+      "Git",
+      "SQL"
+    ],
+    "nice_to_have_skills": [
+      "Pytest"
+    ],
+    "source": "careers.example.com"
+  }
+]
