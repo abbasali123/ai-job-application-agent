@@ -4,8 +4,6 @@ Upload a resume, name a role, and a team of LangGraph agents **finds real job po
 
 ![Matches](docs/screenshots/03-matches.png)
 
-> Screenshots show the app running on bundled sample data (fictional postings and resume).
-
 ## Features
 
 - **Resume analysis** — PDF/TXT/MD → structured profile (Pydantic structured output).
